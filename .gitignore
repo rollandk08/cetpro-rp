@@ -1,0 +1,12 @@
+# Configuracion local de XAMPP / base de datos
+config.php
+
+# Sistema y archivos temporales
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Exportaciones y copias locales
+exports/
+backups/
